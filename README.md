@@ -1,2 +1,2 @@
 # Coding-Challenges
- A collection of codewars, leetcode and other coding challenges
+ A collection of Codewars, LeetCode, and other coding challenges
